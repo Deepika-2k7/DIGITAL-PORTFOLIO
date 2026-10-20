@@ -1,11 +1,11 @@
 {
   "profile": {
     "name": "DEEPIKA P",
-    "headline": "Aspiring software developer skilled in C, Python, DBMS, and SQL, eager to build efficient and scalable applications.",
-    "summary": "Passionate full-stack developer focused on creating modern, responsive web applications. Strong in problem-solving, with hands-on experience in React and real-world projects.",
+    "headline": "Aspiring Software Engineer and CSE student passionate about problem-solving, Data Structures and Algorithms (DSA), and software development. Skilled in C, C++, Java, and Python, with knowledge of DBMS and MySQL.",
+    "summary": "Experienced in building software projects using React and full-stack technologies, focusing on practical, efficient, and user-friendly applications. Continuously learning and improving my technical skills to build impactful software solutions.",
     "email": "deepikapackiaraj@gmail.com",
     "resumeLabel": "Download Resume", 
-    "resumeLink": "/assets/UpdatedResume.pdf",
+    "resumeLink": "/assets/Deepika_P_Resume_Updated (1).pdf",
     "linkedin": "https://www.linkedin.com/in/deepika-p-6b0161289/",
     "github": "https://github.com/Deepika-2k7"
   },
@@ -14,7 +14,7 @@
       "degree": "B.E in Computer Science and Engineering",
       "institution": "Francis Xavier Engineering College",
       "duration": "2025 - 2029",
-      "gpa": "9.682",
+      "gpa": "9.682 - First Year",
       "description": "Strong academic foundation with a practical focus on real-world software development."
     },
     {
@@ -36,22 +36,22 @@
     {
       "title": "Programming Languages",
       "icon": "programming",
-      "skills": ["C", "C++", "Python"]
+      "skills": ["C", "C++", "Java","Python"]
     },
     {
       "title": "Frontend",
       "icon": "frontend",
-      "skills": ["HTML", "Vite", "React"]
+      "skills": ["HTML", "CSS", "JavaScript", "React", "Vite"]
     },
     {
       "title": "Backend",
       "icon": "backend",
-      "skills": ["Node.js"]
+      "skills": ["Node.js", "Express.js"]
     },
     {
-      "title": "Database",
+      "title": "Database & Core Concepts",
       "icon": "database",
-      "skills": ["MySQL", "MongoDB"]
+      "skills": ["MySQL", "MongoDB", "DBMS", "DSA - Learning"]
     },
     {
       "title": "Tools",
@@ -60,6 +60,13 @@
     }
   ],
   "projects": [
+    {
+      "title" : "Dashboard Creation",
+      "description": "Developed a role-based dashboard using Vite with separate Admin and Student login systems. Integrated a Node.js, Express.js, and MongoDB backend to manage tasks, announcements, schedules, and resources through a responsive interface.",
+      "techStack":["Vite", "React.js", "Node.js", "Express.js", "MongoDB", "HTML", "CSS", "JavaScript"],
+      "github":"https://github.com/Deepika-2k7/DASHBOARD-CREATION",
+      "techDocLink":"https://github.com/Deepika-2k7/DASHBOARD-CREATION#readme"
+    },
     {
       "title": "Game-Hub",
       "description": "Game Hub is a responsive website for searching and discovering games with easy filtering and a user-friendly interface.",
@@ -78,6 +85,11 @@
     }
   ],
   "certificates": [
+    {
+      "title": "Oracle Academy",
+      "issuer": "Java Foundations - English",
+      "link": "/images/oraclejava.jpeg"
+    },
     {
       "title": "Top Prompt Creator",
       "issuer": "Google Gemini AI",
@@ -106,14 +118,19 @@
   ],
   "achievements": [
     {
-      "title": "Cisco Virtual Internship",
+      "title": "Yuva Yodha Internal Hackathon",
       "year": "2026",
-      "description": "Recognized as a top prompt creator in the Google Game Jam competition for innovative game design and development."
+      "description": "Shortlisted for the internal hackathon, showcasing innovation, teamwork, and problem-solving through a project idea."
     },
     {
-      "title": "Game-Hub Website",
+      "title": "Smart India Hackathon (SIH)",
       "year": "2026",
-      "description": "Successfully Developed and deployed a responsive Game Hub website for efficient game search and discovery."
+      "description": "Cleared two rounds of college-level selection, qualifying our team to submit our project idea for the national-level evaluation."
+    },
+    {
+      "title": "LeetCode Problem Solving",
+      "year": "2026",
+      "description": "Solved 180 coding problems on LeetCode, strengthening my skills in Data Structures and Algorithms (DSA), logical thinking, and problem-solving."
     },
     {
       "title": "Embedded System",
@@ -129,9 +146,9 @@
   "codingPractice": [
     {
       "platform": "LeetCode",
-      "ranking": "2,604,952",
-      "problemsSolved": "45+",
-      "profileLink": "https://leetcode.com"
+      "ranking": "663,269",
+      "problemsSolved": "180",
+      "profileLink": "https://leetcode.com/u/D2007/"
     },
     {
       "platform": "HackerRank",
