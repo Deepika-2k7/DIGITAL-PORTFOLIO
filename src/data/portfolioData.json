@@ -1,8 +1,8 @@
 {
   "profile": {
     "name": "DEEPIKA P",
-    "headline": "Aspiring Software Engineer and CSE student passionate about problem-solving, Data Structures and Algorithms (DSA), and software development. Skilled in C, C++, Java, and Python, with knowledge of DBMS and MySQL.",
-    "summary": "Experienced in building software projects using React and full-stack technologies, focusing on practical, efficient, and user-friendly applications. Continuously learning and improving my technical skills to build impactful software solutions.",
+    "headline": "Aspiring software developer skilled in C, Python, DBMS, and SQL, eager to build efficient and scalable applications.",
+    "summary": "Passionate full-stack developer focused on creating modern, responsive web applications. Strong in problem-solving, with hands-on experience in React and real-world projects.",
     "email": "deepikapackiaraj@gmail.com",
     "resumeLabel": "Download Resume", 
     "resumeLink": "/assets/Deepika_P_Resume_Updated (1).pdf",
@@ -14,7 +14,7 @@
       "degree": "B.E in Computer Science and Engineering",
       "institution": "Francis Xavier Engineering College",
       "duration": "2025 - 2029",
-      "gpa": "9.682 - First Year",
+      "gpa": "9.682",
       "description": "Strong academic foundation with a practical focus on real-world software development."
     },
     {
@@ -146,9 +146,9 @@
   "codingPractice": [
     {
       "platform": "LeetCode",
-      "ranking": "663,269",
-      "problemsSolved": "180",
-      "profileLink": "https://leetcode.com/u/D2007/"
+      "ranking": "2,604,952",
+      "problemsSolved": "45+",
+      "profileLink": "https://leetcode.com"
     },
     {
       "platform": "HackerRank",
